@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>F2 Master Attendance</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <p>A1LIA x A1 PRIME</p>
+
+    <h1>FAST START 2 (F2)</h1>
+
+    <span>Master Attendance Web App</span>
+  </header>
+
+  <main>
+
+    <section class="panel">
+
+      <h2>Training Information</h2>
+
+      <label for="trainingDate">
+        Training Date
+      </label>
+
+      <select id="trainingDate">
+        <option value="">
+          Loading training dates...
+        </option>
+      </select>
+
+      <label for="trainor">
+        Trainor
+      </label>
+
+      <input
+        id="trainor"
+        placeholder="Enter trainor's full name"
+        autocomplete="name"
+      >
+
+      <button id="loadBtn">
+        Load Attendance List
+      </button>
+
+    </section>
+
+    <section
+      class="panel"
+      id="attendancePanel"
+      hidden
+    >
+
+      <h2>Registered Agents</h2>
+
+      <p id="agentCount"></p>
+
+      <div class="table-wrap">
+
+        <table>
+
+          <thead>
+            <tr>
+              <th>No.</th>
+              <th>Full Name</th>
+              <th>Unit Manager</th>
+              <th>Time In</th>
+              <th>Time Out</th>
+              <th>Remarks</th>
+            </tr>
+          </thead>
+
+          <tbody id="agentRows"></tbody>
+
+        </table>
+
+      </div>
+
+      <button id="saveBtn">
+        Save &amp; Email Master PDF
+      </button>
+
+    </section>
+
+    <p id="status" role="status"></p>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
